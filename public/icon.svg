@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c0c0c"/>
+      <stop offset="50%" stop-color="#151515"/>
+      <stop offset="100%" stop-color="#0f0f0f"/>
+    </linearGradient>
+    
+    <!-- Accent Neon Coral Gradient -->
+    <linearGradient id="coralGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF3A00"/>
+      <stop offset="100%" stop-color="#FF6B00"/>
+    </linearGradient>
+
+    <!-- Golden Crown Profile -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE000"/>
+      <stop offset="100%" stop-color="#799F0C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Smooth Rounded App Border -->
+  <rect width="512" height="512" rx="100" fill="url(#bgGrad)"/>
+  
+  <!-- Outer Tech Border -->
+  <rect x="16" y="16" width="480" height="480" rx="84" fill="none" stroke="url(#coralGrad)" stroke-width="6" stroke-opacity="0.2"/>
+
+  <!-- Styled Westminster Landmark Tower Design -->
+  <g transform="translate(128, 96)">
+    <!-- Main Tower Body -->
+    <rect x="76" y="130" width="104" height="190" rx="4" fill="#1C1C1C" stroke="url(#coralGrad)" stroke-width="4"/>
+    
+    <!-- Clock Tower Face Outer Dial -->
+    <circle cx="128" cy="180" r="28" fill="#111" stroke="#FF4E00" stroke-width="4"/>
+    <circle cx="128" cy="180" r="22" fill="#FFEAA7" opacity="0.9"/>
+    
+    <!-- Clock Indicators & Hands -->
+    <line x1="128" y1="180" x2="128" y2="166" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+    <line x1="128" y1="180" x2="140" y2="180" stroke="#000" stroke-width="3.5" stroke-linecap="round"/>
+    
+    <!-- Decorative Tower Windows (Bank Vault Laser Array vibe) -->
+    <rect x="94" y="235" width="16" height="45" rx="3" fill="#FF4E00" opacity="0.15"/>
+    <rect x="146" y="235" width="16" height="45" rx="3" fill="#FF4E00" opacity="0.15"/>
+    
+    <!-- Tower Spire Pinnacle -->
+    <path d="M 72 130 L 128 40 L 184 130 Z" fill="#1A1A1A" stroke="url(#coralGrad)" stroke-width="4"/>
+    
+    <!-- Crown on top of spire -->
+    <path d="M 120 40 L 128 15 L 136 40 Z" fill="#FF6B00"/>
+    <circle cx="128" cy="12" r="5" fill="#FFEAA7"/>
+  </g>
+
+  <!-- Digital Crypto Grid Floor Indicator -->
+  <path d="M 64 420 L 448 420" stroke="url(#coralGrad)" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 112 432 L 400 432" stroke="url(#coralGrad)" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+
+  <!-- Neon Currency Banker Emblem Overlay -->
+  <g transform="translate(206, 280)">
+    <circle cx="50" cy="50" r="54" fill="#0C0C0C" stroke="#FFEAA7" stroke-width="5" stroke-dasharray="8 4"/>
+    <circle cx="50" cy="50" r="44" fill="url(#coralGrad)"/>
+    <!-- Large Styled Sterling symbol -->
+    <text x="32" y="68" font-family="'Times New Roman', Georgia, serif" font-size="54" font-weight="900" fill="#FFFFFF" text-shadow="0 4px 12px rgba(0,0,0,0.5)">£</text>
+  </g>
+</svg>

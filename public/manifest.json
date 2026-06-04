@@ -1,0 +1,28 @@
+{
+  "short_name": "London Banker",
+  "name": "London Banker - Monopoly Companion Desk",
+  "description": "High-fidelity digital companion & NFC / QR scanner companion for physical Monopoly London edition",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0F0F0F",
+  "theme_color": "#FF4E00",
+  "display": "standalone",
+  "orientation": "portrait"
+}
